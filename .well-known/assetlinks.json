@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "pl.bilans",
+    "sha256_cert_fingerprints": [
+      "79:53:C3:C6:EA:45:AF:2D:B3:76:C2:80:12:23:7C:DC:86:FB:D3:77:BE:5D:01:62:B3:02:B4:4A:05:71:9B:F5"
+    ]
+  }
+}]

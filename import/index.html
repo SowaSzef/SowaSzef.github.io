@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Otwórz w Kcal</title>
+<style>
+body{margin:0 auto;padding:10vh 6vw;max-width:28rem;background:#101515;color:#f5faf7;font:17px/1.5 system-ui}
+strong{color:#bcf39a}h1{font-size:1.75rem}p{color:#cad7d4}
+a,button{display:block;width:100%;box-sizing:border-box;padding:14px;border:0;border-radius:16px;text-decoration:none;text-align:center;background:#bcf39a;color:#14251e;font:inherit;font-weight:600;margin:12px 0}
+button{color:white;background:#2a3938}textarea{width:100%;font-size:16px} [hidden]{display:none}
+</style>
+<strong>Kcal</strong>
+<h1>Sprawdź dane w aplikacji</h1>
+<p id="info">Zapis nastąpi dopiero po Twoim zatwierdzeniu.</p>
+<a id="open" hidden>Otwórz w Kcal</a>
+<button id="copy" hidden>Kopiuj dane importu</button>
+<textarea hidden readonly aria-label="Link importu"></textarea>
+<p>Jeśli telefon nie otworzy aplikacji, skopiuj dane. W Kcal wybierz <b>＋ → Posiłek → Wklej z ChatGPT</b>.</p>
+<script src="open.js"></script>
+</html>
